@@ -1,0 +1,18 @@
+{
+  "name": "Tango App",
+  "short_name": "Tango",
+  "description": "Japanese-English flashcards",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
